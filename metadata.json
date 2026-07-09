@@ -1,0 +1,6 @@
+{
+  "name": "Galamsey AI Monitor",
+  "description": "AI-assisted environmental monitoring dashboard for detecting illegal mining activity from satellite imagery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
